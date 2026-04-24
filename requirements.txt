@@ -1,0 +1,26 @@
+# LexiScan Auto - Requirements
+# Install: pip install -r requirements.txt
+
+# OCR
+pdf2image          # PDF → PIL images for Tesseract
+pytesseract        # Python wrapper for Tesseract OCR
+pymupdf            # Fast native PDF text extraction (fitz)
+opencv-python-headless  # Image preprocessing (no GUI needed)
+Pillow             # Image manipulation
+
+# NLP / NER - Path A
+spacy               # Industrial-strength NLP
+# After install: python -m spacy download en_core_web_sm
+
+# NLP / NER - Path B (Bi-LSTM)
+# tensorflow         # Deep learning framework
+# keras
+
+# Date parsing
+python-dateutil     # Flexible date string parsing
+
+# API
+flask
+
+# Annotation / utilities
+numpy

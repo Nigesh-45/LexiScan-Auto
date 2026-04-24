@@ -1,0 +1,24 @@
+# LexiScan Auto — Docker Compose
+# Run: docker-compose up --build
+
+version: "3.9"
+
+services:
+  lexiscan:
+    build: .
+    container_name: lexiscan-auto
+    ports:
+      - "5001:5001"
+    volumes:
+      # Mount models directory so you can update the NER model without rebuilding
+      - ./models:/app/models:ro
+      # Mount data for batch processing
+      - ./data:/app/data
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5001/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3

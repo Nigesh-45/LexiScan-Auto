@@ -1,0 +1,21 @@
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary and test files
+*.pdf
+tmp*.pdf
+test_contract.pdf
+
+# Environment variables
+.env
+
+# Assuming models might be too large for github, or depending on Git LFS. 
+# If they are small enough, you can remove this.
+# models/
